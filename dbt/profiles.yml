@@ -1,0 +1,8 @@
+workforce:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../warehouse/workforce.duckdb"
+      schema: main
+      threads: 4

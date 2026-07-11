@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    description: "Raw workforce operations data loaded from source CSV extracts."
+    tables:
+      - name: stores
+      - name: employees
+      - name: shifts
+      - name: time_punches
+      - name: calloffs

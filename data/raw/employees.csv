@@ -1,0 +1,94 @@
+employee_id,full_name,home_store_id,department,role,employment_type,hire_date
+1000,Tom Ali,1,Produce,Lead,PT,2026-03-12
+1001,Sam Flores,1,Deli,Clerk,FT,2023-04-12
+1002,Ada Nguyen,1,Bakery,Lead,PT,2023-07-03
+1003,Aisha Vang,1,Bakery,Stocker,PT,2023-12-25
+1004,Rosa Chen,1,Front End,Lead,FT,2025-06-10
+1005,Sam Khan,1,Grocery,Stocker,PT,2025-10-05
+1006,Ben Park,1,Grocery,Cashier,FT,2026-02-03
+1007,Ada Diaz,1,Bakery,Lead,PT,2022-10-23
+1008,Nia Patel,1,Produce,Clerk,FT,2025-01-21
+1009,Lin Diaz,1,Front End,Lead,PT,2024-04-15
+1010,Sam Gray,1,Produce,Baker,PT,2022-07-03
+1011,Tom Park,1,Produce,Stocker,PT,2024-03-16
+1012,Maria Chen,1,Deli,Stocker,FT,2025-01-18
+1013,Omar Brown,1,Deli,Cashier,PT,2023-02-26
+1014,Tom Lopez,1,Produce,Baker,PT,2025-07-14
+1015,Cole Khan,1,Front End,Lead,PT,2023-12-07
+1016,Sam Garcia,1,Grocery,Lead,PT,2023-07-27
+1017,Ada Patel,1,Deli,Cashier,PT,2023-12-20
+1018,Mira Nguyen,1,Grocery,Baker,PT,2024-12-04
+1019,Nia Moore,2,Produce,Cashier,FT,2025-09-16
+1020,Leo Kim,2,Bakery,Clerk,PT,2024-11-09
+1021,Leo Gray,2,Produce,Lead,FT,2022-10-02
+1022,Alex Gray,2,Front End,Cashier,FT,2023-05-12
+1023,Aisha Garcia,2,Produce,Baker,PT,2024-08-11
+1024,Sam Park,2,Produce,Lead,PT,2023-08-11
+1025,Tom Singh,2,Bakery,Cashier,PT,2025-05-29
+1026,Diego Cruz,2,Deli,Stocker,FT,2022-06-20
+1027,Aisha Ali,2,Grocery,Stocker,FT,2025-08-28
+1028,Aisha Nguyen,2,Grocery,Clerk,FT,2023-01-13
+1029,Sam Singh,2,Produce,Stocker,PT,2024-06-25
+1030,Cole Flores,2,Deli,Lead,PT,2025-08-05
+1031,Priya Smith,2,Deli,Stocker,FT,2025-04-08
+1032,Priya Garcia,2,Deli,Stocker,PT,2026-01-12
+1033,Diego Park,2,Deli,Lead,FT,2025-04-05
+1034,Sam Vang,2,Bakery,Clerk,FT,2024-12-07
+1035,Sam Ali,2,Produce,Cashier,PT,2026-04-02
+1036,Maria Kim,2,Deli,Clerk,PT,2024-02-01
+1037,Nia Moore,2,Bakery,Cashier,FT,2023-10-14
+1038,Cole Park,2,Grocery,Stocker,FT,2026-01-03
+1039,Leo Kim,2,Grocery,Baker,FT,2023-07-08
+1040,Sam Ali,2,Deli,Clerk,PT,2022-12-31
+1041,Ada Garcia,2,Bakery,Clerk,FT,2023-02-02
+1042,Tom Brown,3,Front End,Lead,FT,2024-07-24
+1043,Nia Vang,3,Front End,Clerk,FT,2022-09-19
+1044,Priya Patel,3,Bakery,Lead,PT,2023-03-06
+1045,Sam Ali,3,Front End,Stocker,FT,2024-05-18
+1046,Nia Gray,3,Bakery,Clerk,PT,2022-05-23
+1047,Priya Lopez,3,Front End,Clerk,PT,2022-08-13
+1048,Tom Cruz,3,Bakery,Lead,PT,2025-06-18
+1049,Tom Singh,3,Deli,Stocker,PT,2022-10-12
+1050,Rosa Reyes,3,Grocery,Clerk,FT,2025-10-25
+1051,Lin Vang,3,Bakery,Cashier,PT,2024-11-12
+1052,Jordan Park,3,Grocery,Stocker,PT,2022-06-17
+1053,Maria Cruz,3,Front End,Clerk,PT,2025-08-14
+1054,Priya Diaz,3,Bakery,Cashier,PT,2024-12-07
+1055,Lin Kim,3,Deli,Clerk,FT,2025-01-03
+1056,Aisha Reyes,3,Produce,Clerk,FT,2024-01-10
+1057,Aisha Brown,3,Deli,Stocker,FT,2023-09-12
+1058,Aisha Nguyen,3,Produce,Cashier,FT,2025-01-21
+1059,Eva Singh,3,Deli,Baker,FT,2024-10-08
+1060,Lin Flores,3,Front End,Clerk,FT,2024-11-14
+1061,Rosa Gray,3,Bakery,Clerk,FT,2024-07-29
+1062,Maria Moore,3,Grocery,Baker,PT,2024-11-27
+1063,Diego Diaz,3,Deli,Clerk,PT,2022-07-29
+1064,Omar Smith,3,Front End,Baker,FT,2022-11-03
+1065,Nia Park,3,Produce,Lead,FT,2024-01-29
+1066,Lin Gray,3,Bakery,Stocker,FT,2022-07-15
+1067,Nia Brown,3,Deli,Baker,PT,2024-08-18
+1068,Diego Singh,4,Deli,Lead,PT,2023-11-09
+1069,Ada Chen,4,Grocery,Lead,PT,2022-08-12
+1070,Jordan Nguyen,4,Grocery,Lead,PT,2025-03-21
+1071,Ben Moore,4,Bakery,Lead,PT,2025-12-04
+1072,Aisha Lopez,4,Grocery,Clerk,PT,2024-02-04
+1073,Leo Vang,4,Grocery,Baker,FT,2022-06-07
+1074,Jordan Vang,4,Bakery,Baker,PT,2023-10-11
+1075,Ada Singh,4,Deli,Baker,FT,2023-11-08
+1076,Ben Reyes,4,Produce,Stocker,PT,2023-09-03
+1077,Aisha Reyes,4,Deli,Clerk,PT,2022-10-27
+1078,Omar Park,4,Grocery,Lead,FT,2024-06-14
+1079,Diego Patel,4,Deli,Cashier,FT,2025-06-24
+1080,Diego Moore,4,Deli,Baker,PT,2025-12-26
+1081,Kai Ortiz,4,Grocery,Stocker,FT,2023-02-08
+1082,Mira Park,4,Bakery,Lead,PT,2023-12-26
+1083,Alex Khan,4,Front End,Cashier,PT,2023-08-12
+1084,Ada Park,4,Grocery,Cashier,PT,2025-08-14
+1085,Rosa Lopez,4,Deli,Lead,FT,2025-11-12
+1086,Ben Chen,4,Front End,Cashier,FT,2025-02-23
+1087,Tom Patel,4,Deli,Clerk,PT,2023-12-21
+1088,Aisha Patel,4,Grocery,Clerk,PT,2024-05-16
+1089,Ada Lopez,4,Produce,Lead,PT,2026-03-22
+1090,Ben Reyes,4,Front End,Lead,PT,2025-02-10
+1091,Lin Cruz,4,Grocery,Baker,FT,2025-09-10
+1092,Kai Khan,4,Produce,Clerk,PT,2022-07-15

@@ -1,0 +1,29 @@
+version: 2
+models:
+  - name: dim_employee
+    description: "One row per employee with store and tenure attributes."
+    columns:
+      - name: employee_id
+        tests: [unique, not_null]
+  - name: dim_date
+    description: "Calendar spine covering the scheduling window."
+    columns:
+      - name: date_day
+        tests: [unique, not_null]
+  - name: fct_shifts
+    description: "Fact table at the grain of one scheduled shift."
+    columns:
+      - name: shift_id
+        tests: [unique, not_null]
+      - name: employee_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_employee')
+              field: employee_id
+      - name: is_calloff
+        tests:
+          - accepted_values:
+              values: [0, 1]
+  - name: agg_calloff_rate_by_store_week
+    description: "Weekly call-off rate per store for BI dashboards."
